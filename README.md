@@ -16,5 +16,3 @@ I build:
 I care about clean architecture, reliability and performance, and about shipping software that runs in production.
 
 Currently building AI systems, developer tools and agent-based products.
-
-Recent open source in Go: [cashier-stripe-go](https://github.com/rezaulhreza/cashier-stripe-go), Stripe billing for Go.
