@@ -7,7 +7,8 @@ I write Go by choice now, and I build new backends in it. Before Go, I spent yea
 AI native. I won't go back to the old way of working.
 
 I build:
-- APIs and backend services, in Go
+- APIs and backend services
+- Front-end
 - SaaS products
 - Event-driven and real-time systems
 - AI agents, RAG and LLM integrations
